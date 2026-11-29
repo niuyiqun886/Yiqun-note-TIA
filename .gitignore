@@ -9,3 +9,6 @@
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# Obsidian 同步冲突副本
+/.obsidian/*冲突*.json

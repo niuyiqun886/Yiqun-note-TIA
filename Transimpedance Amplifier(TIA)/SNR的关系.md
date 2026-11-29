@@ -52,18 +52,20 @@ $\gamma$ 是对数级慢增长但是用不收敛的，这决定了：
 >[!important] 重要
 >1. 三者的信息量完全一样。
 >2.  $S_i$ 的作用是跨带宽比较不同论文---它把 $B_n$ 除掉了，所以只有他可以拿来横向对标； $\sigma_{in}$ 则是做判决时用的量，因为判决发生在始于，看到的事积分后的总噪声。
->3. 反过来， $\sigma_{in} = S_i \sqrt{B_n}$ 同一个芯片带宽做一倍，$S_i$ 不变而 $\sigma_{in}$ 涨 $\sqrt{2}$ ,MDS 跟着涨  $\sqrt{2}$ 。这是带宽和灵敏度的直接兑换。
+>3. 反过来， $\sigma_{in} = S_i \sqrt{B_n}$ 同一个芯片带宽做一倍，$S_i$ 不变而 $\sigma_{in}$ 涨 $\sqrt{2}$ , MDS 跟着涨  $\sqrt{2}$ 。这是带宽和灵敏度的直接兑换。
 
-MDS(minmum detected signal)最小可检测电流大小。
+MDS (minmum detected signal)最小可检测电流大小。
 
 灵敏度的定义：[^2]    这个注中有一个书中的定义，其实我感觉是和这个是一样的。
 
 $$
-P_{min} = \frac{d \cdot S_i\sqrt{B_n}}{R \cdot M}
+P_{min} = \frac{d \cdot S_i\sqrt{B_n}}{R \cdot M} = \frac{d\cdot \sigma_{in}}{R\cdot M} = \frac{Q\cdot \sigma_{in}}{R\cdot M} = \frac{SNR \cdot \sigma_{in}}{R\cdot M}
 $$
 
 MDS 是电流域的，灵敏度是光功率域的。R是响应度，M是雪崩因子
 
+>[!note] 
+>这里的定义是APD的定义，而注释中的是PIN的定义。差一个雪崩二极管雪崩因子。
 ##### 三. SNR 的四种约定----分歧全在分子分母各取什么
 
 设回波峰值幅度为 $A$ (信号的幅值)，定义 $d \triangleq A/\sigma$   ^e2b806
@@ -259,7 +261,7 @@ k 对输入极不敏感（$Q∼e^{−x^2/2}$）： ^ae594c
 	
 
 
-[^2]: 一个书中给出的定义：
+[^2]: 一个书中给出的定义：这个是PIN的灵敏度
 	$$
 	\begin{gather}
 	i_{s}^{pp} = 2 Q \cdot i_n^{rms} \\[8pt]

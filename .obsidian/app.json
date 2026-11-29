@@ -1,5 +1,7 @@
 {
   "openBehavior": "file:",
+  "newFileLocation": "root",
+  "newFileFolderPath": "Transimpedance Amplifier(TIA)/assets",
   "attachmentFolderPath": "./assets",
   "newLinkFormat": "relative",
   "alwaysUpdateLinks": true,

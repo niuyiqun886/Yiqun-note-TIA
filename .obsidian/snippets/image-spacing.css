@@ -1,0 +1,27 @@
+.markdown-source-view.mod-cm6.is-live-preview .cm-content .image-embed[alt*="|"],
+.markdown-reading-view .image-embed[alt*="|"] img,
+.markdown-reading-view .image-embed img[alt*="|"] {
+  margin-bottom: 1lh !important;
+}
+/* 实时预览：给标记所在行增加一行间距 */
+.markdown-source-view.is-live-preview .cm-line:has(.cm-tag-gl) {
+  padding-bottom: 1lh !important;
+}
+
+.markdown-source-view.is-live-preview .cm-line:not(.cm-active) .cm-tag-gl {
+  visibility: hidden !important;
+}
+
+/* 阅读视图：把标记显示成一行留白 */
+.markdown-reading-view a.tag[href="#gl"] {
+  display: block;
+  height: 1lh;
+  margin: 0;
+  padding: 0;
+  font: inherit;
+  visibility: hidden;
+}
+
+.markdown-reading-view a.tag[href="#gl"] + br {
+  display: none;
+}
