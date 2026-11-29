@@ -554,7 +554,7 @@ H_{R_b}^{-1}(s)
  
 
 
-## 6.4 Noise Optimization 噪声优化  #gl
+## 6.4 Noise Optimization 噪声优化
 - **Noise Optimization of a TIA with FET Front-End. ：** 
 	- 由公式 [[#^fun6-52]] 可得： 令 $C_T = C_D + C_I$  ; $C_I = C_{gs} + C_{gd}$  不包含密勒补偿项(mos的噪声)
 		- ![](assets/08cf19b7-55d8-43d1-9ee1-27ca80765305.png|)^fun6-56
@@ -758,13 +758,24 @@ H_{R_b}^{-1}(s)
 
 # Chapter 7 Advanced Transimpedance Amplifier Design I
 
+## 7.1 TIA with Post Amplifier
 
 
+- **Transimpedance and Bandwidth.**
+	- ![](assets/d031d7e1-d099-447e-b06e-aae515def500.png)
+	-  上图的级联放大器的增益为：
+		- ![](assets/23ca35dc-b97b-4ac2-ac11-e89bf8175266.png)
+		- 后级放大器对整体带宽的影响：(每级放大器都认为是巴特沃兹滤波器)
+			- ![](assets/937bc415-871d-4783-8bf2-3bdc25b5e1c6.png)
+			- 这里的开四次方是根据式 6.8 [[#^049e34]]  取模值，然后令 $\omega_0 = BW_{3dB}$ 计算得到的。
 
-
-
-
-
+- **Transimpedance Limit.**
+	-  n级级联的后级放大器，总的带宽：(还是假设每一级都是巴特沃兹响应)，每个后置放大器都是 $A_0f_A$ 的增益带宽积。
+		- ![](assets/2d7debf4-ea84-4085-8b7e-8efe66ec4ac4.png)
+			- 上面的方程的计算过程。![](assets/f643b50b8db75a9fd1c428b07d4158fc.png)
+		- 由上述方程可知，第一项因子随着n变小，第二项因子 $A_0 f_A/BW_{3dB}$ 随着n增大。幸运的是第二项的因子的增加速度大于第一项的减小的速度。
+		- 下图是随着级数的增加，跨阻电阻的影响。
+		![](assets/c7adcf12-0f0c-4930-b250-95cf945b4029.png)
 
 
 
