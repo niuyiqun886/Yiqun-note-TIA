@@ -924,6 +924,12 @@ H_{R_b}^{-1}(s)
 		3. 衰减光电检测器的电流
 		
 		- **Variable Feedback Resistor.**
+			- ![](assets/062d0897-3fdb-4aa4-a67d-4385443a8525.png)
+			- 如上图：第二种方式的线性范围更宽
+				1. 通过一个在线性区的管子来控制反馈的电阻值
+				2. 通过数组码控制反馈电阻值
+			
+		- **Dynamic Range Improvement.**
 			- 
 
 
